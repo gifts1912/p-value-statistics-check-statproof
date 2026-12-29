@@ -6,6 +6,16 @@ Statistics Check & P-value Review: Recalculate p-values from t and F tests, acco
 
 ![Statistics Check & P-value Review · StatProof — local example with English captions](https://www.zhiyuanv.com/gifs/demo-statproof-en.gif)
 
+## Try it in DeepSeek Harness
+
+For t(10) = 2.00 the two-sided p-value is about 0.07339. The reported 0.040 falls below 0.05.
+
+[See the walkthrough](https://www.zhiyuanv.com/en/deepseek-harness-statproof-plugin.html?utm_source=github_crosspromo&utm_medium=readme&utm_campaign=statproof) · [Manuscript verification](https://www.zhiyuanv.com/en/deepseek-harness-manuscript-workflows.html?utm_source=github_crosspromo&utm_medium=readme&utm_campaign=statproof) · [Practice files](https://www.zhiyuanv.com/assets/harness/statproof-example.zip)
+
+t(10) = 2.00 的双尾 p 值约为 0.07339，原文的 0.040 落在 0.05 的另一侧。
+
+[操作教程](https://www.zhiyuanv.com/deepseek-harness-statproof-plugin.html?utm_source=github_crosspromo&utm_medium=readme&utm_campaign=statproof) · [论文数据核查](https://www.zhiyuanv.com/deepseek-harness-manuscript-workflows.html?utm_source=github_crosspromo&utm_medium=readme&utm_campaign=statproof) · [练习包](https://www.zhiyuanv.com/assets/harness/statproof-example.zip)
+
 ## Install
 
 For DeepSeek Harness Web, run this in a terminal, then restart the host.
