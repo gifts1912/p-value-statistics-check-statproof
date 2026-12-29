@@ -1,5 +1,9 @@
 # StatProof
 
+## 0.1.2
+
+Open the plugin from a new right sidebar tab in DeepSeek Harness. Fix the blocked desktop panel and link the practice files. Switch between English and Chinese in the local workspace.
+
 ## 0.1.1
 
 Statistics Check & P-value Review: Recalculate p-values from t and F tests, account for rounding and flag threshold conflicts. Review reported statistics in Word or plain text locally.

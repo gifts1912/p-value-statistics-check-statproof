@@ -3,7 +3,7 @@
   "name": "com.zhiyuanv/statproof",
   "title": "Statistics Check & P-value Review · StatProof",
   "description": "Statistics Check & P-value Review — Recompute t and F probabilities",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "websiteUrl": "https://zhiyuanv.com/statproof.html",
   "repository": {
     "url": "https://github.com/gifts1912/p-value-statistics-check-statproof",
@@ -22,7 +22,7 @@
     {
       "registryType": "npm",
       "identifier": "p-value-statistics-check-statproof-mcp",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "transport": {
         "type": "stdio"
       },
