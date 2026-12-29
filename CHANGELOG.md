@@ -1,0 +1,7 @@
+# StatProof
+
+## 0.1.1
+
+Statistics Check & P-value Review: Recalculate p-values from t and F tests, account for rounding and flag threshold conflicts. Review reported statistics in Word or plain text locally.
+
+论文统计复核与p值复算：从论文统计结果提取t检验、F检验及自由度，复算p值，识别舍入和显著性阈值冲突。支持单条与整稿核查，缺少条件时标为待核，本机处理。
