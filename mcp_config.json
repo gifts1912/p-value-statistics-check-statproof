@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "p-value-statistics-check-statproof-mcp@0.1.4",
+        "p-value-statistics-check-statproof-mcp@0.1.5",
         "mcp"
       ]
     }
