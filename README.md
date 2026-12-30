@@ -180,3 +180,10 @@ Free and paid DeepSeek Harness / VS Code / Cursor / Claude Code plugins from the
 
 </details>
 <!-- related-plugins:end -->
+
+
+## Pro annual pass · Pro 年会员
+
+免费预览。单项复算免费。全文显示可复算数、阈值冲突数和无法判断项，展开 3 条复算过程。Pro 可展开其余配对和舍入区间，查看修订前后对照或导出全文报告。 **¥19.9/年**，仅本插件有效，到期不自动续费。在插件面板开通或恢复，受限宿主只提供恢复入口。
+
+Single tests and three manuscript results free. Pro includes full comparisons and reports. **CNY 19.9/year** for StatProof only. No automatic renewal. Open the plugin panel to purchase or restore access. Some hosts support restoration only.
